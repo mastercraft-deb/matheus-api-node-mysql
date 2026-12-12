@@ -49,7 +49,7 @@ app.get("/usuarios", async (req, res) => {
   }
 });
 
-// Atualizar usuário - UPDATE
+// Atualizar usuário
 app.put("/usuarios/:id", async (req, res) => {
   try {
     const { id } = req.params;
